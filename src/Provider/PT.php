@@ -33,7 +33,7 @@ class PT extends AbstractEaster
         );
         //add holidays post 2015
         if ($year >= 2016) {
-            $holidays['05-26'] = $this->createData('Corpo de Deus');
+            $holidays[$easter['corpusChristi']->format(self::DATE_FORMAT)] = $this->createData('Corpo de Deus');
             $holidays['10-05'] = $this->createData('Implantação da República');
             $holidays['11-01'] = $this->createData('Dia de Todos os Santos');
             $holidays['12-01'] = $this->createData('Restauração da Independência');
