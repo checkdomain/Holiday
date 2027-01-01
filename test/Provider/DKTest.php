@@ -34,6 +34,10 @@ class DKTest extends AbstractTest
             array('2016-05-16', null, array('name' => '2. Pinsedag')),
             array('2016-12-25', null, array('name' => '1. Juledag')),
             array('2016-12-26', null, array('name' => '2. Juledag')),
+
+            array('2023-05-05', null, array('name' => 'Store Bededag')),
+            array('2024-04-26', null, null),
+            array('2027-04-23', null, null),
         );
     }
 }
